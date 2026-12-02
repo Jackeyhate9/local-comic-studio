@@ -1,0 +1,78 @@
+{
+  "source": "https://github.com/AHEKOT/ComfyUI_VNCCS",
+  "commit": "64d138bdc6a236f1cbd581f22cec3a98dbca0759",
+  "license": "MIT",
+  "integration": "data-only adapter; no upstream Python loaded; no model downloads",
+  "items": [
+    {
+      "id": "expression-smile",
+      "label": "喜悦",
+      "kind": "expression",
+      "prompt": "A single close-up head-and-shoulders study. The character has a simple warm smile, with relaxed eyes and a gently closed mouth.",
+      "source_key": "smile"
+    },
+    {
+      "id": "expression-sad",
+      "label": "悲伤",
+      "kind": "expression",
+      "prompt": "A single close-up head-and-shoulders study. The character looks sad, with downcast eyes and a small quiet frown.",
+      "source_key": "sad"
+    },
+    {
+      "id": "expression-angry",
+      "label": "愤怒",
+      "kind": "expression",
+      "prompt": "A single close-up head-and-shoulders study. The character looks angry, with tense brows, a hard stare, and a tight scowling mouth.",
+      "source_key": "angry"
+    },
+    {
+      "id": "expression-surprised",
+      "label": "惊讶",
+      "kind": "expression",
+      "prompt": "A single close-up head-and-shoulders study. The character looks surprised, with raised eyebrows, wide eyes, and a small open mouth.",
+      "source_key": "surprised"
+    },
+    {
+      "id": "pose-walk",
+      "label": "走路",
+      "kind": "pose",
+      "prompt": "One full body including both feet. Walking mid-stride with opposing arm swing and a clear weight shift.",
+      "source_key": "studio-authored"
+    },
+    {
+      "id": "pose-sit",
+      "label": "坐姿",
+      "kind": "pose",
+      "prompt": "One full body including both feet. Sitting sideways on a plain stool, relaxed shoulders, hands on knees.",
+      "source_key": "studio-authored"
+    },
+    {
+      "id": "pose-run",
+      "label": "奔跑",
+      "kind": "pose",
+      "prompt": "One full body including both feet. Running with a forward lean, bent elbows and separated feet.",
+      "source_key": "studio-authored"
+    },
+    {
+      "id": "pose-turn",
+      "label": "回头",
+      "kind": "pose",
+      "prompt": "One full body including both feet. Turning the torso to look back over one shoulder, a readable twisting silhouette.",
+      "source_key": "studio-authored"
+    },
+    {
+      "id": "view-profile",
+      "label": "侧脸",
+      "kind": "view",
+      "prompt": "A single true side profile portrait, one visible eye, nose silhouette clearly visible.",
+      "source_key": "studio-authored"
+    },
+    {
+      "id": "view-three-quarter",
+      "label": "四分之三视角",
+      "kind": "view",
+      "prompt": "A single three-quarter portrait, head turned 45 degrees, both eyes visible with perspective.",
+      "source_key": "studio-authored"
+    }
+  ]
+}

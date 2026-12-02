@@ -1,0 +1,12 @@
+fastapi==0.115.12
+uvicorn==0.34.2
+httpx==0.28.1
+pydantic==2.11.10
+python-multipart==0.0.22
+python-docx==1.2.0
+Pillow==12.3.0
+websockets==15.0.1
+pytest==9.1.1
+SQLAlchemy==2.0.48
+alembic==1.18.4
+fonttools==4.61.1

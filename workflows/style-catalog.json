@@ -1,0 +1,782 @@
+{
+  "schema_version": "1",
+  "version": "style-library-4",
+  "entries": [
+    {
+      "id": "classic-shonen-v1",
+      "name": "经典少年动作",
+      "era": "1980s",
+      "description": "大块几何眼眉、紧凑五头身、弹性夸张动作",
+      "tags": [
+        "shonen",
+        "dragon",
+        "ball",
+        "少年",
+        "动作",
+        "热血"
+      ],
+      "family": "structural",
+      "profile": {
+        "name": "经典少年动作",
+        "rendering": "Original monochrome sequential-art character design. Redraw structure, do not apply a surface filter.",
+        "linework": "Clean confident variable-weight black ink, heavy outer silhouettes and selective interior marks; large solid black hair masses, no wispy individual hair rendering.",
+        "color_palette": "Black ink, white paper and neutral grays only during structural validation. No chromatic color.",
+        "lighting": "Graphic values obey the specified line and shape language; no cinematic glow or inherited reference lighting.",
+        "texture": "Plain white ground; mark-making only as specified, no generic paper grain overlay.",
+        "composition": "Exaggerated elastic body arcs, springy bent knees, huge readable hand gestures, strong diagonals and speed strokes; prioritize clear action silhouettes over realism. Maintain readable cause and effect, varying shot scale as the story needs.",
+        "character_rendering": "For adults use a compact four-to-five-head caricature. Broad cranium, angular almond eyes with bold upper lids, a wedge-like simple nose and compact mouth. Cylindrical limbs, chunky hands and broad simple feet; geometric construction instead of realistic anatomy. Preserve semantic identity, age, hairstyle, distinguishing marks and outfit ownership from the project Character Bible. Adapt proportions to age. This preset contains no fixed person, gender, hairstyle or clothes.",
+        "background_rendering": "Use the same contour and abstraction system on objects and space; background detail density follows the selected character language. No style mixing.",
+        "negative_constraints": "watermark, labels, written words, dialogue bubbles, copied reference pose, unchanged generic manga face, pseudo text, color tint, mismatched shape language"
+      },
+      "reference_policy": {
+        "identity_grayscale": true,
+        "identity_mode": "approved_design"
+      },
+      "constraints": {
+        "monochrome": true
+      },
+      "shape_signature": "大块几何眼眉、紧凑五头身、弹性夸张动作",
+      "validation": {
+        "status": "not_bundled",
+        "scope": "Private validation images are not distributed; validate locally.",
+        "design_required": true
+      },
+      "color_treatment": {
+        "palette": "Saturated cel colors, warm skin, cobalt jacket, amber ball, restrained warm bookshop colors. Flat two-tone shadows.",
+        "lighting": "Clear cel shading, no photorealistic glow."
+      }
+    },
+    {
+      "id": "sports-realism-v1",
+      "name": "写实体育漫画",
+      "era": "1990s",
+      "description": "自然七至七点五头身、真实骨点与运动重心",
+      "tags": [
+        "sports",
+        "realism",
+        "slam",
+        "dunk",
+        "体育",
+        "写实"
+      ],
+      "family": "structural",
+      "profile": {
+        "name": "写实体育漫画",
+        "rendering": "Original monochrome sequential-art character design. Redraw structure, do not apply a surface filter.",
+        "linework": "Sensitive pen contours with realistic variation, sparse anatomical hatching and grounded black-white values; show folds caused by weight and motion.",
+        "color_palette": "Black ink, white paper and neutral grays only during structural validation. No chromatic color.",
+        "lighting": "Graphic values obey the specified line and shape language; no cinematic glow or inherited reference lighting.",
+        "texture": "Plain white ground; mark-making only as specified, no generic paper grain overlay.",
+        "composition": "Believable running mechanics, counter-rotation of shoulder and pelvis, weight on the planted foot, convincing reach and balance. Observational sports reportage rather than theatrical heroic posing. Maintain readable cause and effect, varying shot scale as the story needs.",
+        "character_rendering": "For adults use natural seven-to-seven-and-a-half-head proportions. Anatomically placed small eyes, visible nose bridge, lips and cheek planes. Grounded shoulder, pelvis and joint relationships. Preserve the person's actual build and age, not superhero muscles. Preserve semantic identity, age, hairstyle, distinguishing marks and outfit ownership from the project Character Bible. Adapt proportions to age. This preset contains no fixed person, gender, hairstyle or clothes.",
+        "background_rendering": "Use the same contour and abstraction system on objects and space; background detail density follows the selected character language. No style mixing.",
+        "negative_constraints": "watermark, labels, written words, dialogue bubbles, copied reference pose, unchanged generic manga face, pseudo text, color tint, mismatched shape language"
+      },
+      "reference_policy": {
+        "identity_grayscale": true,
+        "identity_mode": "approved_design"
+      },
+      "constraints": {
+        "monochrome": true
+      },
+      "shape_signature": "自然七至七点五头身、真实骨点与运动重心",
+      "validation": {
+        "status": "not_bundled",
+        "scope": "Private validation images are not distributed; validate locally.",
+        "design_required": true
+      },
+      "color_treatment": {
+        "palette": "Natural full-color sports illustration, believable skin, indigo jacket, warm orange ball and neutral wood shelves.",
+        "lighting": "Natural daylight and grounded colored shadows."
+      }
+    },
+    {
+      "id": "ornate-shojo-v1",
+      "name": "华丽少女漫画",
+      "era": "1980s",
+      "description": "修长八头身、装饰性眼睛与发丝、轻盈情绪动作",
+      "tags": [
+        "shojo",
+        "sailor",
+        "moon",
+        "少女",
+        "华丽"
+      ],
+      "family": "structural",
+      "profile": {
+        "name": "华丽少女漫画",
+        "rendering": "Original monochrome sequential-art character design. Redraw structure, do not apply a surface filter.",
+        "linework": "Feather-light tapering pen lines, fine hair strands, delicate eyelashes, lace-like selective hatching; sharply different from heavy geometric action ink.",
+        "color_palette": "Black ink, white paper and neutral grays only during structural validation. No chromatic color.",
+        "lighting": "Graphic values obey the specified line and shape language; no cinematic glow or inherited reference lighting.",
+        "texture": "Plain white ground; mark-making only as specified, no generic paper grain overlay.",
+        "composition": "Airy graceful S-curves, softly turned wrists, floating coat hems and extended elegant legs; emotional close-up can dissolve into abstract decorative negative space. Maintain readable cause and effect, varying shot scale as the story needs.",
+        "character_rendering": "For adults use an elegant roughly eight-head silhouette, slender limbs and narrow shoulders. Large vertically elongated expressive eyes, layered lashes and multiple highlights, delicate nose and lips. Ornamental fine hair strands following the character's OWN haircut, never a new haircut. Preserve semantic identity, age, hairstyle, distinguishing marks and outfit ownership from the project Character Bible. Adapt proportions to age. This preset contains no fixed person, gender, hairstyle or clothes.",
+        "background_rendering": "Use the same contour and abstraction system on objects and space; background detail density follows the selected character language. No style mixing.",
+        "negative_constraints": "watermark, labels, written words, dialogue bubbles, copied reference pose, unchanged generic manga face, pseudo text, color tint, mismatched shape language"
+      },
+      "reference_policy": {
+        "identity_grayscale": true,
+        "identity_mode": "approved_design"
+      },
+      "constraints": {
+        "monochrome": true
+      },
+      "shape_signature": "修长八头身、装饰性眼睛与发丝、轻盈情绪动作",
+      "validation": {
+        "status": "not_bundled",
+        "scope": "Private validation images are not distributed; validate locally.",
+        "design_required": true
+      },
+      "color_treatment": {
+        "palette": "Luminous pastel rose, lavender and pale blue, natural warm skin, gentle colored fabric and golden ball.",
+        "lighting": "Soft luminous color, retain delicate ink contours."
+      }
+    },
+    {
+      "id": "european-clear-v1",
+      "name": "欧洲清线冒险",
+      "era": "1950s",
+      "description": "简化豆形五官、均匀轮廓、清楚可读的动作",
+      "tags": [
+        "ligne",
+        "claire",
+        "tintin",
+        "欧式",
+        "清线",
+        "冒险"
+      ],
+      "family": "structural",
+      "profile": {
+        "name": "欧洲清线冒险",
+        "rendering": "Original monochrome sequential-art character design. Redraw structure, do not apply a surface filter.",
+        "linework": "Uniform-width closed black contours of equal importance. Flat enclosed shapes; no crosshatching, screentones, soft shading, painterly edges or sketch texture.",
+        "color_palette": "Black ink, white paper and neutral grays only during structural validation. No chromatic color.",
+        "lighting": "Graphic values obey the specified line and shape language; no cinematic glow or inherited reference lighting.",
+        "texture": "Plain white ground; mark-making only as specified, no generic paper grain overlay.",
+        "composition": "Understated clear pantomime, restrained expressive eyebrows, side-on full-body gesture readable at thumbnail size. Stable spatial staging, every object has a legible simple outline. Maintain readable cause and effect, varying shot scale as the story needs.",
+        "character_rendering": "For adults use a roughly five-to-six-head cartoon. Rounded simplified face, tiny black dot eyes WITHOUT iris rings or highlights, a single rounded nose and a small curved mouth. Hair becomes coherent closed graphic shapes. Plain readable hands and block-like feet; no manga eyelashes. Preserve semantic identity, age, hairstyle, distinguishing marks and outfit ownership from the project Character Bible. Adapt proportions to age. This preset contains no fixed person, gender, hairstyle or clothes.",
+        "background_rendering": "Use the same contour and abstraction system on objects and space; background detail density follows the selected character language. No style mixing.",
+        "negative_constraints": "watermark, labels, written words, dialogue bubbles, copied reference pose, unchanged generic manga face, pseudo text, color tint, mismatched shape language"
+      },
+      "reference_policy": {
+        "identity_grayscale": true,
+        "identity_mode": "approved_design"
+      },
+      "constraints": {
+        "monochrome": true
+      },
+      "shape_signature": "简化豆形五官、均匀轮廓、清楚可读的动作",
+      "validation": {
+        "status": "not_bundled",
+        "scope": "Private validation images are not distributed; validate locally.",
+        "design_required": true
+      },
+      "color_treatment": {
+        "palette": "Flat vivid primary colors, blue jacket, warm skin, yellow ball, cream and red book spines. No gradients.",
+        "lighting": "Even flat lighting, simple clean color shapes."
+      }
+    },
+    {
+      "id": "superhero-v1",
+      "name": "美式英雄漫画",
+      "era": "1960s",
+      "description": "八头身宽肩体块、雕塑式五官、极端透视动作",
+      "tags": [
+        "superhero",
+        "kirby",
+        "美式",
+        "英雄"
+      ],
+      "family": "structural",
+      "profile": {
+        "name": "美式英雄漫画",
+        "rendering": "Original monochrome sequential-art character design. Redraw structure, do not apply a surface filter.",
+        "linework": "Thick brush contours with abrupt thick-thin changes, angular interior cuts and large graphic black shadow masses. Sculptural black-white volume, no soft airbrush.",
+        "color_palette": "Black ink, white paper and neutral grays only during structural validation. No chromatic color.",
+        "lighting": "Graphic values obey the specified line and shape language; no cinematic glow or inherited reference lighting.",
+        "texture": "Plain white ground; mark-making only as specified, no generic paper grain overlay.",
+        "composition": "Forceful heroic diagonals, chest-and-hip twist, extreme hand-toward-viewer foreshortening, planted wide stance and explosive silhouettes. Gesture is theatrical and powerful, visibly different from realistic sports motion. Maintain readable cause and effect, varying shot scale as the story needs.",
+        "character_rendering": "For adults use a powerful roughly eight-head comic-book construction, squared shoulders, strong torso and substantial athletic limbs. Sculpted angular cheek and jaw planes, deep-set eyes, bold nose bridge and defined lips. Strong squared hands and graphic knuckles. Preserve personal identity and outfit, never invent a superhero costume. Preserve semantic identity, age, hairstyle, distinguishing marks and outfit ownership from the project Character Bible. Adapt proportions to age. This preset contains no fixed person, gender, hairstyle or clothes.",
+        "background_rendering": "Use the same contour and abstraction system on objects and space; background detail density follows the selected character language. No style mixing.",
+        "negative_constraints": "watermark, labels, written words, dialogue bubbles, copied reference pose, unchanged generic manga face, pseudo text, color tint, mismatched shape language"
+      },
+      "reference_policy": {
+        "identity_grayscale": true,
+        "identity_mode": "approved_design"
+      },
+      "constraints": {
+        "monochrome": true
+      },
+      "shape_signature": "八头身宽肩体块、雕塑式五官、极端透视动作",
+      "validation": {
+        "status": "not_bundled",
+        "scope": "Private validation images are not distributed; validate locally.",
+        "design_required": true
+      },
+      "color_treatment": {
+        "palette": "Bold full-color comic inks, cobalt and crimson accents, warm skin, golden ball, deep cool colored shadows.",
+        "lighting": "Dramatic directional lighting with graphic color planes."
+      }
+    },
+    {
+      "id": "minimal-daily-v1",
+      "name": "极简日常漫画",
+      "era": "1950s",
+      "description": "圆头三头身、点眼符号五官、少线条喜剧动作",
+      "tags": [
+        "minimal",
+        "daily",
+        "peanuts",
+        "极简",
+        "日常",
+        "四格"
+      ],
+      "family": "structural",
+      "profile": {
+        "name": "极简日常漫画",
+        "rendering": "Original monochrome sequential-art character design. Redraw structure, do not apply a surface filter.",
+        "linework": "Very few slightly hand-wavering black strokes, plain white open space, no shading, hatching, gradients, texture, detailed cloth wrinkles or realistic hair.",
+        "color_palette": "Black ink, white paper and neutral grays only during structural validation. No chromatic color.",
+        "lighting": "Graphic values obey the specified line and shape language; no cinematic glow or inherited reference lighting.",
+        "texture": "Plain white ground; mark-making only as specified, no generic paper grain overlay.",
+        "composition": "Small economical gestures, short-limbed leaning and one-foot bounce, humor communicated by head tilt and eyebrow/mouth marks rather than anatomical detail. Minimal ground line and simple sparse props. Maintain readable cause and effect, varying shot scale as the story needs.",
+        "character_rendering": "Use a compact roughly three-to-four-head caricature, oversized round head and short rounded torso. Tiny black dot eyes, one curved nose mark and one-line mouth. No eyelashes, irises or facial modeling. Short limbs, mitten-like hands, oval feet and coherent rounded hair shapes. Preserve semantic identity, age, hairstyle, distinguishing marks and outfit ownership from the project Character Bible. Adapt proportions to age. This preset contains no fixed person, gender, hairstyle or clothes.",
+        "background_rendering": "Use the same contour and abstraction system on objects and space; background detail density follows the selected character language. No style mixing.",
+        "negative_constraints": "watermark, labels, written words, dialogue bubbles, copied reference pose, unchanged generic manga face, pseudo text, color tint, mismatched shape language"
+      },
+      "reference_policy": {
+        "identity_grayscale": true,
+        "identity_mode": "approved_design"
+      },
+      "constraints": {
+        "monochrome": true
+      },
+      "shape_signature": "圆头三头身、点眼符号五官、少线条喜剧动作",
+      "validation": {
+        "status": "not_bundled",
+        "scope": "Private validation images are not distributed; validate locally.",
+        "design_required": true
+      },
+      "color_treatment": {
+        "palette": "Simple flat cheerful colors, blue jacket, peach skin, orange ball, sparse muted colored shelves.",
+        "lighting": "Flat even colors, minimal shading; retain dot eyes and simple anatomy."
+      }
+    },
+    {
+      "id": "retro-pop-60",
+      "era": "1960s",
+      "name": "复古波普漫画",
+      "description": "粗线、有限原色与印刷网点",
+      "tags": [
+        "美式",
+        "波普",
+        "复古",
+        "pop",
+        "halftone"
+      ],
+      "profile": {
+        "name": "复古波普漫画",
+        "rendering": "flat screen-printed comic illustration",
+        "linework": "bold black contour lines",
+        "color_palette": "limited red yellow blue ink palette, cream paper",
+        "lighting": "flat graphic shadows",
+        "texture": "large regular halftone dots and slight ink grain",
+        "composition": "Vary establishing shots, medium shots and emotional close-ups according to the story; maintain screen direction and readable visual focus.",
+        "character_rendering": "Preserve reference face shape, haircut, body shape, outfit shape and character identity. Apply the selected rendering medium and palette to the character; do not inherit the reference image rendering style.",
+        "background_rendering": "Render architecture, weather, props and people in the SAME selected medium, linework and palette; keep scene geography continuous.",
+        "negative_constraints": "watermark, extra people, extra limbs, mismatched rendering styles, unintended text"
+      },
+      "reference_policy": {
+        "identity_grayscale": false
+      },
+      "constraints": {
+        "monochrome": false
+      },
+      "family": "legacy"
+    },
+    {
+      "id": "clear-line-70",
+      "era": "1970s",
+      "name": "清线冒险漫画",
+      "description": "均匀墨线、平涂和清晰空间",
+      "tags": [
+        "欧式",
+        "清线",
+        "冒险",
+        "ligne",
+        "claire"
+      ],
+      "profile": {
+        "name": "清线冒险漫画",
+        "rendering": "clear-line comic illustration",
+        "linework": "uniform precise ink contours, no loose sketch strokes",
+        "color_palette": "clean restrained flat colors",
+        "lighting": "even readable daylight",
+        "texture": "smooth printed paper, minimal texture",
+        "composition": "Vary establishing shots, medium shots and emotional close-ups according to the story; maintain screen direction and readable visual focus.",
+        "character_rendering": "Preserve reference face shape, haircut, body shape, outfit shape and character identity. Apply the selected rendering medium and palette to the character; do not inherit the reference image rendering style.",
+        "background_rendering": "Render architecture, weather, props and people in the SAME selected medium, linework and palette; keep scene geography continuous.",
+        "negative_constraints": "watermark, extra people, extra limbs, mismatched rendering styles, unintended text"
+      },
+      "reference_policy": {
+        "identity_grayscale": false
+      },
+      "constraints": {
+        "monochrome": false
+      },
+      "family": "legacy"
+    },
+    {
+      "id": "ink-wash-70",
+      "era": "1970s",
+      "name": "水墨连环画",
+      "description": "墨色浓淡、简练人物与大片留白",
+      "tags": [
+        "中式",
+        "水墨",
+        "连环画",
+        "ink",
+        "wash"
+      ],
+      "profile": {
+        "name": "水墨连环画",
+        "rendering": "traditional ink-wash sequential art",
+        "linework": "expressive brush contour lines",
+        "color_palette": "black ink and pale gray washes on white paper, no chromatic colors",
+        "lighting": "light expressed through empty white space",
+        "texture": "rice-paper grain and dry-brush marks",
+        "composition": "Vary establishing shots, medium shots and emotional close-ups according to the story; maintain screen direction and readable visual focus.",
+        "character_rendering": "Preserve reference face shape, haircut, body shape, outfit shape and character identity. Apply the selected rendering medium and palette to the character; do not inherit the reference image rendering style.",
+        "background_rendering": "Render architecture, weather, props and people in the SAME selected medium, linework and palette; keep scene geography continuous.",
+        "negative_constraints": "chromatic colors, colored skin, colored clothing, full-color painting, watermark, extra people, extra limbs, mismatched rendering styles, unintended text"
+      },
+      "reference_policy": {
+        "identity_grayscale": true
+      },
+      "constraints": {
+        "monochrome": true
+      },
+      "family": "legacy"
+    },
+    {
+      "id": "shojo-80",
+      "era": "1980s",
+      "name": "复古少女漫画",
+      "description": "细线、网点、情绪特写和留白",
+      "tags": [
+        "日式",
+        "少女",
+        "黑白",
+        "shojo"
+      ],
+      "profile": {
+        "name": "复古少女漫画",
+        "rendering": "black-and-white romantic manga",
+        "linework": "delicate precise ink lines and fine hair strands",
+        "color_palette": "strict grayscale only, white paper, black ink; no colors anywhere",
+        "lighting": "soft luminous tonal contrast",
+        "texture": "fine screentones and restrained sparkle motifs",
+        "composition": "Vary establishing shots, medium shots and emotional close-ups according to the story; maintain screen direction and readable visual focus.",
+        "character_rendering": "Preserve reference face shape, haircut, body shape, outfit shape and character identity. Apply the selected rendering medium and palette to the character; do not inherit the reference image rendering style.",
+        "background_rendering": "Render architecture, weather, props and people in the SAME selected medium, linework and palette; keep scene geography continuous.",
+        "negative_constraints": "chromatic colors, colored skin, colored clothing, full-color painting, watermark, extra people, extra limbs, mismatched rendering styles, unintended text"
+      },
+      "reference_policy": {
+        "identity_grayscale": true
+      },
+      "constraints": {
+        "monochrome": true
+      },
+      "family": "legacy"
+    },
+    {
+      "id": "adventure-80",
+      "era": "1980s",
+      "name": "经典冒险漫画",
+      "description": "强轮廓、清晰动作和节奏对比",
+      "tags": [
+        "日式",
+        "冒险",
+        "热血",
+        "黑白",
+        "action",
+        "manga"
+      ],
+      "profile": {
+        "name": "经典冒险漫画",
+        "rendering": "black-and-white adventure manga",
+        "linework": "confident clean contours and compact crosshatching",
+        "color_palette": "strict black white and gray across the entire image; no colors",
+        "lighting": "strong directional black shadow shapes",
+        "texture": "controlled screentone dots, speed lines only for actual motion",
+        "composition": "Vary establishing shots, medium shots and emotional close-ups according to the story; maintain screen direction and readable visual focus.",
+        "character_rendering": "Preserve reference face shape, haircut, body shape, outfit shape and character identity. Apply the selected rendering medium and palette to the character; do not inherit the reference image rendering style.",
+        "background_rendering": "Render architecture, weather, props and people in the SAME selected medium, linework and palette; keep scene geography continuous.",
+        "negative_constraints": "chromatic colors, colored skin, colored clothing, full-color painting, watermark, extra people, extra limbs, mismatched rendering styles, unintended text"
+      },
+      "reference_policy": {
+        "identity_grayscale": true
+      },
+      "constraints": {
+        "monochrome": true
+      },
+      "family": "legacy"
+    },
+    {
+      "id": "hk-action-90",
+      "era": "1990s",
+      "name": "港风动作漫画",
+      "description": "浓重笔墨、强透视和高反差配色",
+      "tags": [
+        "港漫",
+        "动作",
+        "武侠",
+        "彩色",
+        "hong",
+        "kong"
+      ],
+      "profile": {
+        "name": "港风动作漫画",
+        "rendering": "dramatic colored action comic",
+        "linework": "bold brush ink strokes, sharp dynamic contours",
+        "color_palette": "deep warm reds and cool blues with black ink",
+        "lighting": "high contrast directional lighting",
+        "texture": "dense hatching and restrained airbrush gradients",
+        "composition": "Vary establishing shots, medium shots and emotional close-ups according to the story; maintain screen direction and readable visual focus.",
+        "character_rendering": "Preserve reference face shape, haircut, body shape, outfit shape and character identity. Apply the selected rendering medium and palette to the character; do not inherit the reference image rendering style.",
+        "background_rendering": "Render architecture, weather, props and people in the SAME selected medium, linework and palette; keep scene geography continuous.",
+        "negative_constraints": "watermark, extra people, extra limbs, mismatched rendering styles, unintended text"
+      },
+      "reference_policy": {
+        "identity_grayscale": false
+      },
+      "constraints": {
+        "monochrome": false
+      },
+      "family": "legacy"
+    },
+    {
+      "id": "bw-manga-90",
+      "era": "1990s",
+      "name": "黑白日式漫画",
+      "description": "黑墨、细排线和层次明确的网点",
+      "tags": [
+        "日式",
+        "黑白",
+        "青年",
+        "日漫",
+        "manga",
+        "monochrome"
+      ],
+      "profile": {
+        "name": "黑白日式漫画",
+        "rendering": "strict monochrome Japanese ink manga, never colored illustration",
+        "linework": "precise black contours, clean fine crosshatching",
+        "color_palette": "ONLY pure black, white and neutral gray, including ALL skin, hair, clothes, props and background; translate colored references to grayscale tonal values",
+        "lighting": "clear white highlights and coherent black shadow masses",
+        "texture": "fine monochrome halftone screentone on clean white paper",
+        "composition": "Vary establishing shots, medium shots and emotional close-ups according to the story; maintain screen direction and readable visual focus.",
+        "character_rendering": "Preserve reference face shape, haircut, body shape, outfit shape and character identity. Apply the selected rendering medium and palette to the character; do not inherit the reference image rendering style.",
+        "background_rendering": "Render architecture, weather, props and people in the SAME selected medium, linework and palette; keep scene geography continuous.",
+        "negative_constraints": "chromatic colors, colored skin, colored clothing, full-color painting, watermark, extra people, extra limbs, mismatched rendering styles, unintended text"
+      },
+      "reference_policy": {
+        "identity_grayscale": true
+      },
+      "constraints": {
+        "monochrome": true
+      },
+      "family": "legacy"
+    },
+    {
+      "id": "cel-color-90",
+      "era": "1990s",
+      "name": "赛璐璐彩色漫画",
+      "description": "硬边色块、干净线稿和统一明暗",
+      "tags": [
+        "日式",
+        "赛璐璐",
+        "动画",
+        "彩色",
+        "cel"
+      ],
+      "profile": {
+        "name": "赛璐璐彩色漫画",
+        "rendering": "hand-drawn cel-colored comic",
+        "linework": "clean tapered ink outlines",
+        "color_palette": "limited harmonious colors with two-tone cel shadows",
+        "lighting": "consistent hard-edged shadow direction",
+        "texture": "flat opaque paint, no photographic grain",
+        "composition": "Vary establishing shots, medium shots and emotional close-ups according to the story; maintain screen direction and readable visual focus.",
+        "character_rendering": "Preserve reference face shape, haircut, body shape, outfit shape and character identity. Apply the selected rendering medium and palette to the character; do not inherit the reference image rendering style.",
+        "background_rendering": "Render architecture, weather, props and people in the SAME selected medium, linework and palette; keep scene geography continuous.",
+        "negative_constraints": "watermark, extra people, extra limbs, mismatched rendering styles, unintended text"
+      },
+      "reference_policy": {
+        "identity_grayscale": false
+      },
+      "constraints": {
+        "monochrome": false
+      },
+      "family": "legacy"
+    },
+    {
+      "id": "indie-00",
+      "era": "2000s",
+      "name": "独立钢笔漫画",
+      "description": "克制排线、日常观察与纸本感",
+      "tags": [
+        "独立",
+        "钢笔",
+        "黑白",
+        "indie",
+        "pen"
+      ],
+      "profile": {
+        "name": "独立钢笔漫画",
+        "rendering": "hand-inked independent graphic novel",
+        "linework": "slightly irregular pen strokes, restrained crosshatching",
+        "color_palette": "black ink, warm white paper and neutral gray only",
+        "lighting": "natural simple tonal lighting",
+        "texture": "light paper grain, visibly drawn ink",
+        "composition": "Vary establishing shots, medium shots and emotional close-ups according to the story; maintain screen direction and readable visual focus.",
+        "character_rendering": "Preserve reference face shape, haircut, body shape, outfit shape and character identity. Apply the selected rendering medium and palette to the character; do not inherit the reference image rendering style.",
+        "background_rendering": "Render architecture, weather, props and people in the SAME selected medium, linework and palette; keep scene geography continuous.",
+        "negative_constraints": "chromatic colors, colored skin, colored clothing, full-color painting, watermark, extra people, extra limbs, mismatched rendering styles, unintended text"
+      },
+      "reference_policy": {
+        "identity_grayscale": true
+      },
+      "constraints": {
+        "monochrome": true
+      },
+      "family": "legacy"
+    },
+    {
+      "id": "soft-paint-00",
+      "era": "2000s",
+      "name": "柔光半厚涂",
+      "description": "保留漫画结构的柔和体积和笔触",
+      "tags": [
+        "柔光",
+        "半厚涂",
+        "数字",
+        "绘画",
+        "soft",
+        "paint"
+      ],
+      "profile": {
+        "name": "柔光半厚涂",
+        "rendering": "soft semi-painted comic illustration",
+        "linework": "subtle drawn contours retained around expressive faces",
+        "color_palette": "muted warm-cool colors, coherent restrained palette",
+        "lighting": "soft diffuse light and gentle volume",
+        "texture": "visible restrained painterly brush texture, no photo skin",
+        "composition": "Vary establishing shots, medium shots and emotional close-ups according to the story; maintain screen direction and readable visual focus.",
+        "character_rendering": "Preserve reference face shape, haircut, body shape, outfit shape and character identity. Apply the selected rendering medium and palette to the character; do not inherit the reference image rendering style.",
+        "background_rendering": "Render architecture, weather, props and people in the SAME selected medium, linework and palette; keep scene geography continuous.",
+        "negative_constraints": "watermark, extra people, extra limbs, mismatched rendering styles, unintended text"
+      },
+      "reference_policy": {
+        "identity_grayscale": false
+      },
+      "constraints": {
+        "monochrome": false
+      },
+      "family": "legacy"
+    },
+    {
+      "id": "watercolor-10",
+      "era": "2010s",
+      "name": "透明水彩漫画",
+      "description": "透明色层、纸张纹理和轻盈线条",
+      "tags": [
+        "水彩",
+        "透明",
+        "纸张",
+        "watercolor"
+      ],
+      "profile": {
+        "name": "透明水彩漫画",
+        "rendering": "transparent watercolor comic on textured white paper, visibly hand painted",
+        "linework": "thin loose expressive ink outlines, broken dry-brush edges",
+        "color_palette": "pale translucent cool blue and soft amber washes, much unpainted white paper",
+        "lighting": "gentle diffuse light carried by transparent washes",
+        "texture": "visible watercolor blooms, pigment edges and granulating paper texture; never smooth cel shading",
+        "composition": "Vary establishing shots, medium shots and emotional close-ups according to the story; maintain screen direction and readable visual focus.",
+        "character_rendering": "Preserve reference face shape, haircut, body shape, outfit shape and character identity. Apply the selected rendering medium and palette to the character; do not inherit the reference image rendering style.",
+        "background_rendering": "Render architecture, weather, props and people in the SAME selected medium, linework and palette; keep scene geography continuous.",
+        "negative_constraints": "watermark, extra people, extra limbs, mismatched rendering styles, unintended text"
+      },
+      "reference_policy": {
+        "identity_grayscale": false
+      },
+      "constraints": {
+        "monochrome": false
+      },
+      "family": "legacy"
+    },
+    {
+      "id": "webtoon-10",
+      "era": "2010s",
+      "name": "韩式 Webtoon",
+      "description": "轻线、数字平涂和舒展的对白空间",
+      "tags": [
+        "韩式",
+        "韩漫",
+        "竖屏",
+        "数字",
+        "webtoon"
+      ],
+      "profile": {
+        "name": "韩式 Webtoon",
+        "rendering": "modern Korean webtoon comic rendering",
+        "linework": "thin smooth clean linework",
+        "color_palette": "clear harmonious digital colors, controlled cel shadows",
+        "lighting": "soft readable digital lighting",
+        "texture": "smooth flat digital finish, no paper grain",
+        "composition": "Vary establishing shots, medium shots and emotional close-ups according to the story; maintain screen direction and readable visual focus.",
+        "character_rendering": "Preserve reference face shape, haircut, body shape, outfit shape and character identity. Apply the selected rendering medium and palette to the character; do not inherit the reference image rendering style.",
+        "background_rendering": "Render architecture, weather, props and people in the SAME selected medium, linework and palette; keep scene geography continuous.",
+        "negative_constraints": "watermark, extra people, extra limbs, mismatched rendering styles, unintended text"
+      },
+      "reference_policy": {
+        "identity_grayscale": false
+      },
+      "constraints": {
+        "monochrome": false
+      },
+      "family": "legacy"
+    },
+    {
+      "id": "cinematic-10",
+      "era": "2010s",
+      "name": "电影感写实漫画",
+      "description": "写实造型、叙事光线与克制色调",
+      "tags": [
+        "电影",
+        "写实",
+        "光影",
+        "cinematic",
+        "realistic"
+      ],
+      "profile": {
+        "name": "电影感写实漫画",
+        "rendering": "cinematic realistic graphic novel illustration",
+        "linework": "controlled subtle drawn outlines, not a photograph",
+        "color_palette": "restrained cinematic cool blue and warm amber palette",
+        "lighting": "motivated dramatic lighting with readable faces",
+        "texture": "detailed drawn surfaces, restrained film-like grain",
+        "composition": "Vary establishing shots, medium shots and emotional close-ups according to the story; maintain screen direction and readable visual focus.",
+        "character_rendering": "Preserve reference face shape, haircut, body shape, outfit shape and character identity. Apply the selected rendering medium and palette to the character; do not inherit the reference image rendering style.",
+        "background_rendering": "Render architecture, weather, props and people in the SAME selected medium, linework and palette; keep scene geography continuous.",
+        "negative_constraints": "watermark, extra people, extra limbs, mismatched rendering styles, unintended text"
+      },
+      "reference_policy": {
+        "identity_grayscale": false
+      },
+      "constraints": {
+        "monochrome": false
+      },
+      "family": "legacy"
+    },
+    {
+      "id": "pastel-20",
+      "era": "2020s",
+      "name": "粉彩治愈漫画",
+      "description": "低饱和暖色、柔和轮廓和简洁背景",
+      "tags": [
+        "粉彩",
+        "治愈",
+        "温暖",
+        "pastel",
+        "cozy"
+      ],
+      "profile": {
+        "name": "粉彩治愈漫画",
+        "rendering": "gentle pastel slice-of-life comic",
+        "linework": "soft colored pencil-like contours",
+        "color_palette": "low-saturation peach mint cream and lavender",
+        "lighting": "broad soft natural light",
+        "texture": "subtle chalk and pencil texture, simplified background detail",
+        "composition": "Vary establishing shots, medium shots and emotional close-ups according to the story; maintain screen direction and readable visual focus.",
+        "character_rendering": "Preserve reference face shape, haircut, body shape, outfit shape and character identity. Apply the selected rendering medium and palette to the character; do not inherit the reference image rendering style.",
+        "background_rendering": "Render architecture, weather, props and people in the SAME selected medium, linework and palette; keep scene geography continuous.",
+        "negative_constraints": "watermark, extra people, extra limbs, mismatched rendering styles, unintended text"
+      },
+      "reference_policy": {
+        "identity_grayscale": false
+      },
+      "constraints": {
+        "monochrome": false
+      },
+      "family": "legacy"
+    },
+    {
+      "id": "risograph-20",
+      "era": "2020s",
+      "name": "双色孔版漫画",
+      "description": "双色套印、颗粒和纸本视觉",
+      "tags": [
+        "孔版",
+        "双色",
+        "版画",
+        "risograph",
+        "two",
+        "tone"
+      ],
+      "profile": {
+        "name": "双色孔版漫画",
+        "rendering": "two-ink risograph comic",
+        "linework": "bold drawn contours and simplified graphic forms",
+        "color_palette": "ONLY deep navy ink and coral ink on cream paper, no full color rendering",
+        "lighting": "lighting expressed through overlapping two ink shapes",
+        "texture": "visible ink grain and slight two-color registration variation",
+        "composition": "Vary establishing shots, medium shots and emotional close-ups according to the story; maintain screen direction and readable visual focus.",
+        "character_rendering": "Preserve reference face shape, haircut, body shape, outfit shape and character identity. Apply the selected rendering medium and palette to the character; do not inherit the reference image rendering style.",
+        "background_rendering": "Render architecture, weather, props and people in the SAME selected medium, linework and palette; keep scene geography continuous.",
+        "negative_constraints": "watermark, extra people, extra limbs, mismatched rendering styles, unintended text"
+      },
+      "reference_policy": {
+        "identity_grayscale": false
+      },
+      "constraints": {
+        "monochrome": false
+      },
+      "family": "legacy"
+    },
+    {
+      "id": "bw-line-20",
+      "era": "2020s",
+      "name": "极简黑白线稿",
+      "description": "留白、清晰轮廓和少量排线",
+      "tags": [
+        "极简",
+        "黑白",
+        "线稿",
+        "minimal",
+        "lineart"
+      ],
+      "profile": {
+        "name": "极简黑白线稿",
+        "rendering": "minimal black-and-white line-art comic",
+        "linework": "crisp economical black outlines and very sparse hatching",
+        "color_palette": "pure white background, black ink only, no color fills",
+        "lighting": "light suggested by line density, mostly white paper",
+        "texture": "clean paper without painted shading",
+        "composition": "Vary establishing shots, medium shots and emotional close-ups according to the story; maintain screen direction and readable visual focus.",
+        "character_rendering": "Preserve reference face shape, haircut, body shape, outfit shape and character identity. Apply the selected rendering medium and palette to the character; do not inherit the reference image rendering style.",
+        "background_rendering": "Render architecture, weather, props and people in the SAME selected medium, linework and palette; keep scene geography continuous.",
+        "negative_constraints": "chromatic colors, colored skin, colored clothing, full-color painting, watermark, extra people, extra limbs, mismatched rendering styles, unintended text"
+      },
+      "reference_policy": {
+        "identity_grayscale": true
+      },
+      "constraints": {
+        "monochrome": true
+      },
+      "family": "legacy"
+    }
+  ]
+}
